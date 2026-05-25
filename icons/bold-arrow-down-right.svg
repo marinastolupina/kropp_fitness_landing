@@ -1,0 +1,17 @@
+<svg width="82" height="81" viewBox="0 0 82 81" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_90134_5)">
+<path d="M80.492 16.6044L64.0406 0.152994V51.9039L12.1368 9.53674e-06L0.499939 11.6369L52.4038 63.5317H0.652924L17.1123 79.9921H80.492V16.6044Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_d_90134_5" x="-3.50006" y="0" width="87.9921" height="87.9921" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_90134_5"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_90134_5" result="shape"/>
+</filter>
+</defs>
+</svg>
